@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.arzmods.potatopvp.mixin",
+  "client": [
+    "EntityRendererMixin",
+    "ParticleEngineMixin",
+    "SimpleTextureMixin",
+    "SpriteContentsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
